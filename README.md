@@ -30,7 +30,7 @@ India caps the retail price of essential ("scheduled") medicines through ceiling
 2. NPPA updated price list as on 27/05/2026 (Drugs Controller, Kerala): https://dc.kerala.gov.in/wp-content/uploads/2026/06/NPPA-UPDATED-PRICE-LIST-AS-ON-27-05-2026.pdf
 3. Drugs (Prices Control) Order, 2013: https://www.pharma-dept.gov.in/sites/default/files/DPCO%202013.pdf
 4. PIB, GST for Affordable Healthcare (12 Sep 2025): https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025912633801.pdf
-5. PIB, ceiling prices fixed for 935 formulations: https://pib.gov.in/PressReleasePage.aspx?PRID=2200935
+5. PIB, NPPA price control measures under DPCO 2013: https://pib.gov.in/PressReleasePage.aspx?PRID=2200935
 6. Indian Medicine Dataset (second source): https://github.com/junioralive/Indian-Medicine-Dataset
 
 Built with Python, pandas, Plotly and Streamlit, with AI assistance (Claude).
